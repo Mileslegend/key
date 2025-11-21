@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+
+# Next.js build outputs
+.next
+out
+
+# Common build outputs
+build
+dist
+coverage
+
+# Framework/tooling caches
+.turbo
+.vercel
+
+# VCS
+.git
+
+# OS / IDE
+desktop.ini
+.DS_Store
+.idea
+.vscode
+
+# Logs
+*.log
+
+# Assets and large files that Prettier can't/shouldn't parse
+public

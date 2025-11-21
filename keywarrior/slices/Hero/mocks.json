@@ -1,0 +1,36 @@
+[
+  {
+    "__TYPE__": "SharedSliceContent",
+    "variation": "default",
+    "primary": {
+      "heading": {
+        "__TYPE__": "StructuredTextContent",
+        "value": [
+          {
+            "type": "heading1",
+            "content": {
+              "text": "Vowel"
+            }
+          }
+        ]
+      },
+      "body": {
+        "__TYPE__": "StructuredTextContent",
+        "value": [
+          {
+            "type": "paragraph",
+            "content": {
+              "text": "Elit elit commodo magna officia eu eu dolore aute. Anim aute aute ex adipisicing pariatur irure excepteur non sint do occaecat mollit. Id tempor non id."
+            }
+          }
+        ]
+      },
+      "buy_button_text": {
+        "__TYPE__": "FieldContent",
+        "value": "television",
+        "type": "Text"
+      }
+    },
+    "items": []
+  }
+]
